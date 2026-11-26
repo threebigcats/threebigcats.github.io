@@ -23,7 +23,7 @@ comments: false
 
 ## 联系方式
 
-- 邮箱：<a href="mailto:shenmiao1983@gmail.com">shenmiao1983@gmail.com</a>
-- GitHub：<a href="https://github.com/threebigcats">github.com/threebigcats</a>
+- 邮箱：[shenmiao1983@gmail.com](mailto:shenmiao1983@gmail.com)
+- GitHub：[github.com/threebigcats](https://github.com/threebigcats)
 
 如果你也在做类似的资料整理，欢迎写信交流。

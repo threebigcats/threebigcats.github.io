@@ -1,0 +1,44 @@
+/* 中文排版微调 —— 想改字号、行距就改这里的数字 */
+
+body {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC",
+               "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.post-content {
+  font-size: 17px;
+  line-height: 1.95;
+}
+
+.post-content p {
+  margin-bottom: 1.15em;
+}
+
+.post-content h2 {
+  margin-top: 2.2em;
+  font-weight: 700;
+}
+
+.post-content h3 {
+  margin-top: 1.8em;
+  font-weight: 600;
+}
+
+.post-content blockquote {
+  border-inline-start: 4px solid var(--border);
+  padding-inline-start: 1em;
+  color: var(--secondary);
+}
+
+.post-title,
+.home-info .entry-header h1,
+.first-entry .entry-header h1 {
+  letter-spacing: 0.02em;
+  font-weight: 700;
+}
+
+.post-tags a,
+.post-meta {
+  letter-spacing: 0.02em;
+}

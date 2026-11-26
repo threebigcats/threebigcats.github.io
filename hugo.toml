@@ -1,0 +1,79 @@
+baseURL = "https://example.org/"
+locale = "zh-CN"
+defaultContentLanguage = "zh"
+title = "史林拾遗"
+theme = "PaperMod"
+publishDir = "docs"
+enableRobotsTXT = true
+hasCJKLanguage = true
+summaryLength = 120
+
+[languages]
+  [languages.zh]
+    weight = 1
+    label = "中文"
+    locale = "zh-CN"
+    title = "史林拾遗"
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  description = "读书笔记、档案整理与旧刊札记"
+  keywords = ["历史", "档案", "旧刊", "读书笔记"]
+  author = "刘金明"
+  DateFormat = "2006年1月2日"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowToc = true
+  TocOpen = false
+  ShowFullTextinRSS = true
+  ShowWordCount = true
+
+  [params.homeInfoParams]
+    Title = "史林拾遗"
+    Content = "读书笔记、档案整理与旧刊札记。<br>这里存放我读过的史料、整理过的目录，以及一些还没想清楚的问题。"
+
+  [[params.socialIcons]]
+    name = "mail"
+    url = "mailto:you@example.com"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "index.xml"
+
+[[menu.main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "archives"
+  name = "归档"
+  url = "/archives/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "about"
+  name = "关于"
+  url = "/about/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "search"
+  name = "搜索"
+  url = "/search/"
+  weight = 40
+
+[markup.goldmark.renderer]
+  unsafe = true

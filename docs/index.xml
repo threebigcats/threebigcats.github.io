@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>史林拾遗</title><link>https://threebigcats.github.io/</link><description>Recent content on 史林拾遗</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://threebigcats.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>整理《甘肃妇女》目录的一点经验</title><link>https://threebigcats.github.io/posts/gan-su-fu-nu-mulu/</link><pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate><guid>https://threebigcats.github.io/posts/gan-su-fu-nu-mulu/</guid><description>扫描件按 20 页一切、文件名统一、页码表和实物对得上——这三件事做到了，后面查资料会省很多时间。</description><content:encoded><![CDATA[<p>扫描旧期刊最容易出的问题，不是扫描质量，而是<strong>页码混乱</strong>：扫描仪自动进纸、跳页、重扫，最后一堆文件对不上原刊。</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>一以贯之</title><link>https://threebigcats.github.io/</link><description>Recent content on 一以贯之</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://threebigcats.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>整理《甘肃妇女》目录的一点经验</title><link>https://threebigcats.github.io/posts/gan-su-fu-nu-mulu/</link><pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate><guid>https://threebigcats.github.io/posts/gan-su-fu-nu-mulu/</guid><description>扫描件按 20 页一切、文件名统一、页码表和实物对得上——这三件事做到了，后面查资料会省很多时间。</description><content:encoded><![CDATA[<p>扫描旧期刊最容易出的问题，不是扫描质量，而是<strong>页码混乱</strong>：扫描仪自动进纸、跳页、重扫，最后一堆文件对不上原刊。</p>
 <h2 id="三条规矩">三条规矩</h2>
 <ol>
 <li><strong>命名统一</strong>：<code>期名-序号.pdf</code>，序号从 1 开始，不足两位补零。这样按文件名排序就等于按阅读顺序排序。</li>
@@ -18,9 +18,9 @@
 <blockquote>
 <p>整理原则：先存疑，后结论。凡是无法核对原刊的，都标注&quot;待查&quot;。</p>
 </blockquote>
-]]></content:encoded></item><item><title>关于</title><link>https://threebigcats.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://threebigcats.github.io/about/</guid><description>关于我和这个站点</description><content:encoded><![CDATA[<h2 id="我是谁">我是谁</h2>
-<p>我读历史，主要关心中国近代史，尤其是西北地方的期刊、妇女议题和基层社会。</p>
-<p>目前在做的事情是把自己收集到的旧期刊一本本数字化：拆分、编号、核对页码，做成可以查的目录表。</p>
+]]></content:encoded></item><item><title>关于</title><link>https://threebigcats.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://threebigcats.github.io/about/</guid><description>关于我和这个站点</description><content:encoded><![CDATA[<h2 id="关于我">关于我</h2>
+<p>网名「三只小肥猫」。读历史，主要关心中国近代史，尤其是西北地方的期刊、妇女议题和基层社会。</p>
+<p>目前在做的事情，是把自己收集到的旧期刊一本本数字化：拆分、编号、核对页码，做成可以查的目录表。</p>
 <h2 id="这个站点做什么">这个站点做什么</h2>
 <ul>
 <li><strong>文章</strong>：读书札记、史料辨析，以及整理档案时遇到的问题</li>
@@ -29,8 +29,8 @@
 </ul>
 <h2 id="联系方式">联系方式</h2>
 <ul>
-<li>邮箱：（待填写）</li>
-<li>GitHub：（待填写）</li>
+<li>邮箱：<a href="mailto:shenmiao1983@gmail.com"><a href="mailto:shenmiao1983@gmail.com">shenmiao1983@gmail.com</a></a></li>
+<li>GitHub：<a href="https://github.com/threebigcats">github.com/threebigcats</a></li>
 </ul>
 <p>如果你也在做类似的资料整理，欢迎写信交流。</p>
 ]]></content:encoded></item></channel></rss>

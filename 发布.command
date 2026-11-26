@@ -20,7 +20,7 @@ echo ""
 if ! git remote get-url origin >/dev/null 2>&1; then
   echo "→ 创建仓库 $NAME/$REPO ..."
   gh repo create "$REPO" --public --source=. --remote=origin \
-    --description "个人网站：史林拾遗" >/dev/null || { echo "❌ 创建仓库失败"; read -r -p "按回车退出..." _; exit 1; }
+    --description "一以贯之 · 读书笔记与档案整理" >/dev/null || { echo "❌ 创建仓库失败"; read -r -p "按回车退出..." _; exit 1; }
   echo "✓ 仓库已创建"
 fi
 
